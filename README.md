@@ -1,12 +1,28 @@
-# Dashboard de Vendas (Python + Streamlit)
 
-## Como usar
+como Foi Criado
 
-1. Instale as dependências:
-pip install -r requirements.txt
 
-2. Crie o banco:
-python database.py
+1. Banco de dados
 
-3. Rode o dashboard:
-streamlit run app.py
+Usei o SQLite
+ Guarda todas as vendas (produto, valor, data)
+
+2. Backend (dados)
+
+Usei Pandas
+ Lê o banco e organiza os dados
+
+3. Frontend (dashboard web)
+
+Usei Streamlit
+ Mostra tudo no navegador (gráficos, filtros, KPIs)
+
+ 
+ 4. Criação do banco (database.py)
+Aqui foi feito:
+
+ banco vendas.db
+
+ tabela vendas
+
+Gerar dados 
